@@ -1,0 +1,24 @@
+# Local production-like run: docker compose up --build  ->  http://localhost:5000
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: grocery_fresh_mart
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 3s
+      retries: 10
+  app:
+    build: .
+    ports: ["5000:5000"]
+    depends_on: { db: { condition: service_healthy } }
+    environment:
+      DATABASE_URL: postgres://postgres:postgres@db:5432/grocery_fresh_mart
+      JWT_SECRET: local-docker-secret-change-me-0123456789abcdef
+      CLIENT_URL: "*"
+      ADMIN_PASSWORD: Admin@12345
+volumes:
+  pgdata:

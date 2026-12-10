@@ -1,0 +1,39 @@
+# Render Blueprint – one web service (API + React app) and one PostgreSQL database.
+# Deploy: push this repo to GitHub, then in Render choose New > Blueprint and select the repo.
+databases:
+  - name: grocery-fresh-mart-db
+    plan: free
+    databaseName: grocery_fresh_mart
+    user: freshmart
+
+services:
+  - type: web
+    name: grocery-fresh-mart
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "20"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: grocery-fresh-mart-db
+          property: connectionString
+      - key: DATABASE_SSL
+        value: "true"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SERVE_CLIENT
+        value: "true"
+      - key: CLIENT_URL
+        value: "*"
+      - key: ADMIN_EMAIL
+        value: admin@freshmart.pk
+      - key: ADMIN_PASSWORD
+        sync: false   # Render asks you to type this during setup
+      - key: SEED_DEMO_DATA
+        value: "true"
