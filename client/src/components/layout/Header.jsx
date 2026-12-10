@@ -154,7 +154,7 @@ export default function Header() {
         <div className="container-page flex h-9 items-center justify-center gap-2 text-xs font-medium sm:justify-between">
           <p className="flex items-center gap-2"><Truck className="h-4 w-4 text-citrus-400" />
             Free delivery on orders above Rs. 3,000 · Same-day delivery in Lahore, Karachi &amp; Islamabad</p>
-          <p className="hidden sm:block">Need help? <a href="tel:+924235761234" className="font-semibold hover:underline">042-3576-1234</a></p>
+          <p className="hidden sm:block">Need help? <a href="tel:+923134345308" className="font-semibold hover:underline">03134345308</a></p>
         </div>
       </div>
 

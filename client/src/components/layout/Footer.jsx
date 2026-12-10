@@ -52,8 +52,8 @@ export default function Footer() {
           <h3 className="mb-4 font-sans text-sm font-bold uppercase tracking-wider text-white">Get in touch</h3>
           <ul className="space-y-3 text-sm">
             <li className="flex gap-3"><MapPin className="h-5 w-5 shrink-0 text-citrus-400" />Plot 21, Main Boulevard, Gulberg III, Lahore, Pakistan</li>
-            <li className="flex gap-3"><Phone className="h-5 w-5 shrink-0 text-citrus-400" /><a href="tel:+924235761234" className="hover:text-white">042-3576-1234</a></li>
-            <li className="flex gap-3"><Mail className="h-5 w-5 shrink-0 text-citrus-400" /><a href="mailto:support@groceryfreshmart.pk" className="hover:text-white">support@groceryfreshmart.pk</a></li>
+            <li className="flex gap-3"><Phone className="h-5 w-5 shrink-0 text-citrus-400" /><a href="tel:+923134345308" className="hover:text-white">03134345308</a></li>
+            <li className="flex gap-3"><Mail className="h-5 w-5 shrink-0 text-citrus-400" /><a href="mailto:queenq4704977@gmail.com" className="hover:text-white">queenq4704977@gmail.com</a></li>
             <li className="flex gap-3"><Clock className="h-5 w-5 shrink-0 text-citrus-400" />Every day, 8:00 AM – 11:00 PM</li>
           </ul>
         </div>
