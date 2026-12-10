@@ -7,8 +7,8 @@ import { Field, PageHeader, Spinner } from '../components/ui';
 
 const INFO = [
   { icon: MapPin, title: 'Visit us', lines: ['Plot 21, Main Boulevard', 'Gulberg III, Lahore, Pakistan'] },
-  { icon: Phone, title: 'Call us', lines: ['042-3576-1234', 'WhatsApp: 0300-1234567'], href: 'tel:+924235761234' },
-  { icon: Mail, title: 'Email us', lines: ['support@groceryfreshmart.pk', 'orders@groceryfreshmart.pk'], href: 'mailto:support@groceryfreshmart.pk' },
+  { icon: Phone, title: 'Call us', lines: ['03134345308', 'WhatsApp: 03134345308'], href: 'tel:+923134345308' },
+  { icon: Mail, title: 'Email us', lines: ['queenq4704977@gmail.com'], href: 'mailto:queenq4704977@gmail.com' },
   { icon: Clock, title: 'Business hours', lines: ['Mon – Sun: 8:00 AM – 11:00 PM', 'Deliveries: 9:00 AM – 10:00 PM'] },
 ];
 
